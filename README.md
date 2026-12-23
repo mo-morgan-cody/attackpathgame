@@ -23,7 +23,7 @@
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/attackpath-analyzer.git
+git clone https://github.com/<mo-morgan-cody>/attackpath-analyzer.git
 cd attackpath-analyzer
 python attackpath.py
 ```
